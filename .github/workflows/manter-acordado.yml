@@ -1,11 +1,11 @@
 name: Manter o banco acordado
 
 # O Supabase grátis pausa o projeto depois de alguns dias sem uso, e aí o app mostra "Sem conexão".
-# Esta ação chama uma função mínima do banco a cada dois dias pra ele continuar ativo.
+# Esta ação chama uma função mínima do banco todo dia pra ele continuar ativo.
 
 on:
   schedule:
-    - cron: "17 11 */2 * *"
+    - cron: "17 11 * * *"
   workflow_dispatch:
 
 jobs:
