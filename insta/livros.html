@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"PI";src:url("fonts/playfair-italic.ttf")}
+@font-face{font-family:"PB";src:url("fonts/playfair-bold.ttf")}
+@font-face{font-family:"PR";src:url("fonts/playfair-regular.ttf")}
+body{margin:0;background:#333}
+.post{width:1080px;height:1350px;position:relative;overflow:hidden;margin:0 0 20px;
+  background:url("gen/renda-bege.jpg") center/1080px auto repeat}
+.tint{position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 55%,rgba(255,250,244,.10),rgba(90,60,50,.16))}
+.at{position:absolute;left:0;right:0;top:44px;text-align:center;font-family:"PB";font-size:18px;letter-spacing:.24em;color:#5E1A26}
+.at span{background:rgba(250,245,238,.9);padding:8px 18px;border-radius:30px}
+.card{position:absolute;left:110px;right:110px;top:102px;height:262px;background:#FBF6EF;border-radius:6px;
+  box-shadow:0 14px 34px rgba(60,30,20,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.card:before{content:"";position:absolute;inset:12px;border:1.5px solid rgba(94,26,38,.45);border-radius:3px}
+.k{font-family:"PB";font-size:16px;letter-spacing:.32em;text-transform:uppercase;color:#8E5A62;margin-bottom:14px}
+.t{font-family:"PI";font-size:60px;line-height:1.05;color:#5E1A26;padding:0 40px}
+.t b{font-family:"PB";font-style:normal}
+.liv{position:absolute;height:350px}
+.liv img{height:100%;display:block;filter:drop-shadow(0 14px 18px rgba(40,20,15,.35)) drop-shadow(0 2px 3px rgba(40,20,15,.25))}
+.n{position:absolute;top:-16px;left:-16px;width:44px;height:44px;border-radius:50%;background:#5E1A26;color:#FBF6EF;
+  font-family:"PB";font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.cta{position:absolute;left:0;right:0;bottom:46px;text-align:center}
+.cta span{display:inline-block;background:#5E1A26;color:#FBF6EF;font-family:"PR";font-size:25px;padding:14px 36px;border-radius:40px;letter-spacing:.02em}
+.cta b{font-family:"PB"}
+</style></head><body>
+<script>
+const LIVROS=[
+ ["01-deixe-me-ser-mulher",  78,415,-3],
+ ["02-cristianismo-puro-e-simples",412,428,2],
+ ["03-paixao-e-pureza",      760,418,-2],
+ ["04-mentiras",              92,820,2],
+ ["05-mulher-segundo-coracao",418,812,-2],
+ ["06-significado-casamento",754,824,3],
+];
+const TITULOS=[
+ ['', 'Livros que vão te <b>incomodar</b><br>(do jeito certo)'],
+ ['Livros que toda mulher cristã', 'deveria ler <b>antes dos 30</b>'],
+];
+TITULOS.forEach(([k,t],i)=>{
+  const livros=LIVROS.map(([f,x,y,r],j)=>`<div class="liv" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)"><img src="livros/recortes/${f}.png"><div class="n">${j+1}</div></div>`).join('');
+  document.write(`<div class="post" id="p${i+1}"><div class="tint"></div>
+  <div class="at"><span>@rebecafortunato__</span></div>
+  <div class="card">${k?`<div class="k">${k}</div>`:''}<div class="t" ${k?'style="font-size:56px"':''}>${t}</div></div>
+  ${livros}
+  <div class="cta"><span>Comente <b>LIVROS</b> que eu te mando os links</span></div></div>`);
+});
+</script>
+</body></html>
