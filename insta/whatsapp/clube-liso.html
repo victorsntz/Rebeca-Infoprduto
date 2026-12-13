@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"GV";src:url("../fonts/great-vibes.ttf")}
+body{margin:0}
+.p{width:1080px;height:1080px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.n{font-family:"GV";font-size:150px;line-height:1;white-space:nowrap;padding-bottom:12px}
+</style></head><body>
+<div class="p" id="p1" style="background:#5E1A26"><div class="n" style="color:#F4E8DA">Rebeca Fortunato</div></div>
+<div class="p" id="p2" style="background:#F3E9DF"><div class="n" style="color:#5E1A26">Rebeca Fortunato</div></div>
+<script>document.fonts.ready.then(()=>document.querySelectorAll('.n').forEach(n=>{n.style.fontSize=(150*800/n.getBoundingClientRect().width)+'px'}))</script>
+</body></html>
