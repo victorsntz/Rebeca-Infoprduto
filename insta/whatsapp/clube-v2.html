@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"GV";src:url("../fonts/great-vibes.ttf")}
+body{margin:0}
+.p{width:1080px;height:1080px;position:relative;overflow:hidden;background:#5E1A26;margin-bottom:10px}
+.tex{position:absolute;inset:0;background:url(../gen/pinturas/tapete-bordo.jpg) center/1080px;filter:grayscale(1) contrast(1.2);mix-blend-mode:soft-light;opacity:.32}
+.fl{position:absolute;background:url(../../site/assets/img/capa.png) no-repeat;background-size:1700px auto}
+.v{position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 50%,rgba(94,26,38,.9),rgba(94,26,38,0))}
+.c{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.n{font-family:"GV";font-size:150px;line-height:1;color:#F4E8DA;white-space:nowrap;padding-bottom:10px;text-shadow:0 2px 18px rgba(40,6,12,.45)}
+</style></head><body>
+<div class="p" id="p1">
+  <div class="fl" style="left:0;top:0;width:470px;height:400px;background-position:-20px -20px;-webkit-mask-image:radial-gradient(120% 120% at 0 0,#000 45%,transparent 72%)"></div>
+  <div class="fl" style="right:0;bottom:0;width:470px;height:440px;background-position:calc(100% + 20px) calc(100% + 20px);-webkit-mask-image:radial-gradient(120% 120% at 100% 100%,#000 42%,transparent 70%)"></div>
+  <div class="c"><div class="n">Rebeca Fortunato</div></div>
+</div>
+<div class="p" id="p2"><div class="tex"></div><div class="v"></div>
+  <div class="fl" style="left:0;top:0;width:470px;height:400px;background-position:-20px -20px;-webkit-mask-image:radial-gradient(120% 120% at 0 0,#000 45%,transparent 72%)"></div>
+  <div class="fl" style="right:0;bottom:0;width:470px;height:440px;background-position:calc(100% + 20px) calc(100% + 20px);-webkit-mask-image:radial-gradient(120% 120% at 100% 100%,#000 42%,transparent 70%)"></div>
+  <div class="c"><div class="n">Rebeca Fortunato</div></div>
+</div>
+<div class="p" id="p3"><div class="tex"></div><div class="v"></div>
+  <div class="c"><div class="n">Rebeca Fortunato</div></div>
+</div>
+<script>document.fonts.ready.then(()=>document.querySelectorAll('.n').forEach(n=>{n.style.fontSize=(150*820/n.getBoundingClientRect().width)+'px'}))</script>
+</body></html>
