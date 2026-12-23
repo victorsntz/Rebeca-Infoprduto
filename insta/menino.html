@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"PI";src:url("fonts/playfair-italic.ttf")}
+@font-face{font-family:"PR";src:url("fonts/playfair-regular.ttf")}
+body{margin:0}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;background:#2f3a2c}
+.bg{position:absolute;left:0;top:-279px;width:1080px}
+svg{position:absolute;left:0;top:0}
+.txt{position:absolute;left:352px;width:376px;top:390px;height:570px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.v{font-family:"PI";font-size:37px;line-height:1.18;color:#1d1a18;padding:0 44px}
+.r{font-family:"PR";font-size:19px;letter-spacing:.12em;color:#2a2523;margin-top:70px}
+.at{font-family:"PR";font-size:12px;letter-spacing:.22em;color:#6d6560;position:absolute;bottom:34px}
+</style></head><body><div class="p" id="p">
+<img class="bg" src="referencias/xadrez-isaias.jpg">
+<svg width="1080" height="1350"><defs>
+<filter id="rasgo" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" seed="11" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="16" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="papel"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="2"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".08"/></feComponentTransfer></filter>
+<filter id="sombra"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000" flood-opacity=".25"/></filter>
+</defs>
+<g filter="url(#sombra)"><g filter="url(#rasgo)"><rect x="352" y="390" width="376" height="570" fill="#F1EFEA"/></g></g>
+<rect x="352" y="390" width="376" height="570" filter="url(#papel)"/>
+</svg>
+<div class="txt"><div class="v">Porque um menino nos nasceu, um filho se nos deu.</div><div class="r">Isaías 9:6</div><div class="at">@REBECAFORTUNATO__</div></div>
+</div></body></html>
