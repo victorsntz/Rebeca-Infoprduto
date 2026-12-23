@@ -92,6 +92,7 @@ Este arquivo é lido sozinho no começo de cada conversa. Ele resume tudo o que 
   - Só o @rebecafortunato__ como assinatura, sem o nome do produto.
   - Topo de funil não vende o caderno.
   - O @ costuma ir em cima.
+  - Legenda sempre começa com "Siga @rebecafortunato__". Arte pronta e legenda (.txt) vão pro Drive: Rebeca Fortunato > Criativos > Dezembro > ESTATICOS (id 1XCKThqi6i14DQhLKOAw8R2N4Lo5yofwB).
   - Fonte que ele gosta: Playfair Display. A serif da marca é a Caslon.
 - Gerar imagem: o conector Figma (`generate_image`) funcionou antes, mas estava desconectado na última vez. Quem reconecta é o Victor, nas configurações de conectores do claude.ai.
 - O terminal não baixa nada de figma.com nem de supabase.co. Pra baixar uma imagem, rodar a ação `baixar-imagem.yml` (campos `urls`, `nomes` e `pasta`) e depois dar `git pull`.
