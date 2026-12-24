@@ -93,6 +93,7 @@ Este arquivo é lido sozinho no começo de cada conversa. Ele resume tudo o que 
   - Topo de funil não vende o caderno.
   - O @ costuma ir em cima.
   - Legenda sempre começa com "Siga @rebecafortunato__". Arte pronta e legenda (.txt) vão pro Drive: Rebeca Fortunato > Criativos > Dezembro > ESTATICOS (id 1XCKThqi6i14DQhLKOAw8R2N4Lo5yofwB). A legenda tem **o mesmo nome da arte**, só troca .png por .txt (ex.: "SALMOS 42.1 - corca.png" e "SALMOS 42.1 - corca.txt"), senão não aparece no portal de conteúdos.
+  - A Rebeca **não é católica**: nada de crucifixo, santo, terço ou imagem de Maria nas artes. Se a referência tiver, tirar.
   - **Nunca deixar palavra viúva** (uma palavra sozinha na última linha). Quebrar as linhas na mão com `<br>` pra ficarem equilibradas, na arte e em qualquer texto.
   - Fonte que ele gosta: Playfair Display. A serif da marca é a Caslon.
 - Gerar imagem: o conector Figma (`generate_image`) funcionou antes, mas estava desconectado na última vez. Quem reconecta é o Victor, nas configurações de conectores do claude.ai.
